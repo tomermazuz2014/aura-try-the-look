@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>AURA — Try the Look</title>
-<link rel="preload" href="assets/fonts/ploni-demibold.otf" as="font" type="font/otf" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet">
 <link rel="icon" href="data:,">
 <link rel="stylesheet" href="style.css">
 </head>
@@ -15,24 +15,17 @@
   <nav><a href="#">Women</a><a href="#">Men</a><a href="#">New in</a><a href="#">Studio</a></nav>
   <button class="bag" id="bagBtn">Bag <span id="count">0</span></button>
 </header>
-<main class="stage">
+<main class="stage" id="stage">
   <h1 class="hero" id="hero" aria-label="Try the Look."></h1>
   <p class="sub" id="sub">Digital fitting room</p>
   <div class="index" id="index"></div>
   <section class="runway" id="runway" aria-label="Models"></section>
-  <div class="bottombar">
-    <div class="look">
-      <div class="kicker">Look</div>
-      <div class="look-name" id="lookName"></div>
-    </div>
-    <div class="controls">
-      <button class="arrow" id="prev" aria-label="Previous">&larr;</button>
-      <div class="dots" id="dots"></div>
-      <button class="arrow" id="next" aria-label="Next">&rarr;</button>
-    </div>
-    <div class="shopwrap">
-      <button class="shop-btn" id="shopBtn">Shop the look <span>&rarr;</span></button>
-    </div>
+  <div class="lookname" id="lookName" aria-live="polite"></div>
+  <button class="shop-btn" id="shopBtn">Shop the look <span>&rarr;</span></button>
+  <div class="controls" id="controls">
+    <button class="arrow" id="prev" aria-label="Previous">&larr;</button>
+    <div class="dots" id="dots"></div>
+    <button class="arrow" id="next" aria-label="Next">&rarr;</button>
   </div>
 </main>
 <section class="sheet" id="sheet" aria-hidden="true">
