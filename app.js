@@ -1,15 +1,15 @@
 /* AURA — casting runway: ten looks, five visible (two left, centre, two right), infinite loop, GSAP only. */
 const LOOKS=[
-  {name:"Essential Tee & Dark Denim",          src:"assets/m01.webp"},
-  {name:"Half-Zip Knit & Cream Trousers",      src:"assets/m02.webp"},
-  {name:"Olive Overshirt & Charcoal Trousers", src:"assets/m03.webp"},
-  {name:"Linen Shirt & Navy Trousers",         src:"assets/m04.webp"},
-  {name:"Navy Crew Knit & Stone Chinos",       src:"assets/m05.webp"},
-  {name:"Charcoal Topcoat & Black Trousers",   src:"assets/m06.webp"},
-  {name:"Powder Blue Oxford & Khaki Chinos",   src:"assets/m07.webp"},
-  {name:"Camel Bomber & Black Trousers",       src:"assets/m08.webp"},
-  {name:"Cream Hoodie & Dark Denim",           src:"assets/m09.webp"},
-  {name:"Field Jacket & Black Trousers",       src:"assets/m10.webp"}
+  {name:"Essential Tee & Dark Denim",          src:"assets/look01.webp"},
+  {name:"Half-Zip Knit & Cream Trousers",      src:"assets/look02.webp"},
+  {name:"Olive Overshirt & Charcoal Trousers", src:"assets/look03.webp"},
+  {name:"Linen Shirt & Navy Trousers",         src:"assets/look04.webp"},
+  {name:"Navy Crew Knit & Stone Chinos",       src:"assets/look05.webp"},
+  {name:"Charcoal Topcoat & Black Trousers",   src:"assets/look06.webp"},
+  {name:"Powder Blue Oxford & Khaki Chinos",   src:"assets/look07.webp"},
+  {name:"Camel Bomber & Black Trousers",       src:"assets/look08.webp"},
+  {name:"Cream Hoodie & Dark Denim",           src:"assets/look09.webp"},
+  {name:"Field Jacket & Black Trousers",       src:"assets/look10.webp"}
 ];
 const N=LOOKS.length, EASE="expo.out";
 const $=id=>document.getElementById(id);
