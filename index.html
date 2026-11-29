@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AURA — Try the Look</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400;6..96,500&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="cursor" id="cursor"></div>
+<header class="top">
+  <div class="logo">AURA</div>
+  <nav><a href="#">Women</a><a href="#">Men</a><a href="#">New in</a><a href="#">Studio</a></nav>
+  <button class="bag" id="bagBtn">Bag <span id="count">0</span></button>
+</header>
+<main class="stage" id="stage">
+  <h1 class="hero" id="hero" aria-label="Try the Look."></h1>
+  <p class="sub" id="sub">Digital fitting room</p>
+  <div class="index" id="index"></div>
+  <section class="runway" id="runway" aria-label="Models"></section>
+  <aside class="rail" id="rail">
+    <div class="rail-head">Build the look</div>
+    <div class="rail-list" id="railList"></div>
+    <button class="shop-btn" id="shopBtn">Shop the look <span>&rarr;</span></button>
+  </aside>
+  <div class="controls" id="controls">
+    <button class="arrow" id="prev" aria-label="Previous">&larr;</button>
+    <div class="dots" id="dots"></div>
+    <button class="arrow" id="next" aria-label="Next">&rarr;</button>
+  </div>
+  <div class="lock" id="lock">Fitting room unavailable for this model</div>
+  <button class="back" id="back">&larr; All models</button>
+</main>
+<section class="sheet" id="sheet" aria-hidden="true">
+  <div class="sheet-inner">
+    <div><div class="sheet-kicker">Added to your selection</div><div class="sheet-name" id="sheetName"></div><div class="sheet-note">Free returns within 30 days</div></div>
+    <div class="sheet-actions"><button class="close" id="closeSheet">Close</button><button class="add" id="addBtn">Add to bag</button></div>
+  </div>
+</section>
+<script src="vendor/gsap.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
